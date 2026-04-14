@@ -1,0 +1,24 @@
+# LLM Quota Statusline Configuration
+# Only fill in keys for providers you want to monitor.
+# Lines starting with # are comments. Empty values = provider disabled.
+
+# --- GLM (智谱) ---
+# Get your keys at:
+#   CN:  https://open.bigmodel.cn/usercenter/apikeys
+#   INTL: https://api.z.ai/apikeys
+GLM_CN_KEY=
+GLM_INTL_KEY=
+
+# --- MiniMax (海螺AI) ---
+# Get your keys at:
+#   CN:  https://platform.minimaxi.com/
+#   INTL: https://platform.minimax.io/
+MINIMAX_CN_KEY=
+MINIMAX_INTL_KEY=
+
+# --- Kimi / Moonshot (月之暗面) ---
+# Get your keys at:
+#   CN:  https://platform.moonshot.cn/console/api-keys
+#   INTL: https://platform.kimi.ai/
+KIMI_CN_KEY=
+KIMI_INTL_KEY=

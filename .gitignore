@@ -1,0 +1,13 @@
+# Never commit real config with API keys
+llm-quota.conf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
